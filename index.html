@@ -139,26 +139,26 @@
     .masthead {
       width: min(100%, var(--page));
       margin-inline: auto;
-      padding: var(--space-md) var(--space-sm) var(--space-sm);
-      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--gutter);
+      border-block-end: 1px solid var(--color-rule);
+      text-align: left;
     }
 
     .masthead__issue {
-      display: flex;
-      justify-content: center;
-      gap: var(--space-sm);
-      color: var(--color-muted);
+      color: var(--color-ink);
       font-family: var(--font-display);
-      font-size: var(--text-caption);
+      font-size: var(--text-small);
       line-height: 1.4;
     }
 
     .masthead__brand {
       display: block;
-      padding-block: var(--space-xs);
-      border-block: 1px solid var(--color-rule);
-      font-family: var(--font-display);
-      font-size: var(--text-feature);
+      color: var(--color-muted);
+      font-size: var(--text-caption);
       font-weight: 500;
       line-height: 1.25;
     }
@@ -701,10 +701,6 @@
         padding-inline: var(--gutter);
       }
 
-      .masthead__brand {
-        font-size: var(--text-feature);
-      }
-
       .hero__proof {
         grid-template-columns: repeat(3, minmax(0, 1fr));
       }
@@ -774,15 +770,8 @@
 </head>
 <body>
   <header class="masthead" aria-label="ページヘッダー">
-    <p class="masthead__issue">
-      <span>手作り結婚指輪</span>
-      <span>鎌倉彫金工房</span>
-    </p>
+    <p class="masthead__issue">手作り結婚指輪</p>
     <a class="masthead__brand" href="https://www.kamakura-chokin.com/">鎌倉彫金工房</a>
-    <nav class="masthead__nav" aria-label="ページ内ナビゲーション">
-      <a href="#experience">体験を見る</a>
-      <a href="#reserve">空席案内へ</a>
-    </nav>
   </header>
 
   <main>
@@ -790,16 +779,16 @@
       <div class="hero__layout">
         <div class="hero__copy">
           <p class="hero__kicker">結婚指輪を探しはじめたふたりへ</p>
-          <h1 id="hero-title">ふたりで作る、<br>結婚指輪。</h1>
+          <h1 id="hero-title">結婚指輪は、<br>ふたりで作れる。</h1>
           <div class="hero__proof" role="group" aria-label="ファーストビューの要点">
             <p class="proof-item">
-              <span class="proof-item__value">買うだけじゃない</span>
+              <span class="proof-item__value">思い出まで残る</span>
             </p>
             <p class="proof-item">
-              <span class="proof-item__value">職人サポート</span>
+              <span class="proof-item__value">職人が支える</span>
             </p>
             <p class="proof-item">
-              <span class="proof-item__value">最短約3時間</span>
+              <span class="proof-item__value">永久保証で安心</span>
             </p>
           </div>
           <div class="hero__actions" role="group" aria-label="主要な行動">
