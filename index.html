@@ -254,7 +254,7 @@
 
     .hero__copy {
       display: grid;
-      gap: var(--stack-lg);
+      gap: var(--stack-md);
       align-content: end;
     }
 
@@ -266,17 +266,11 @@
     }
 
     .hero h1 {
-      max-width: 11em;
+      max-width: 9em;
       font-family: var(--font-display);
       font-size: var(--text-display);
       font-weight: 500;
       line-height: var(--leading-tight);
-    }
-
-    .hero__lede {
-      max-width: var(--measure-wide);
-      font-size: var(--text-body-lg);
-      line-height: var(--leading-body);
     }
 
     .hero__actions {
@@ -288,31 +282,23 @@
 
     .hero__proof {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: minmax(0, 1fr);
       gap: var(--space-sm);
       max-width: var(--measure-wide);
     }
 
     .proof-item {
       min-width: 0;
-      padding-block: var(--space-xs);
+      padding-block: var(--space-sm);
       border-block-start: 1px solid var(--color-rule);
     }
 
     .proof-item__value {
       display: block;
       font-family: var(--font-display);
-      font-size: var(--text-h3);
+      font-size: var(--text-body-lg);
       line-height: var(--leading-tight);
       color: var(--color-ink);
-    }
-
-    .proof-item__label {
-      display: block;
-      margin-block-start: var(--space-3xs);
-      color: var(--color-muted);
-      font-size: var(--text-caption);
-      line-height: var(--leading-caption);
     }
 
     .button {
@@ -719,6 +705,10 @@
         font-size: var(--text-feature);
       }
 
+      .hero__proof {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
       .stage__visuals,
       .staff-grid,
       .proof-grid,
@@ -799,25 +789,17 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero__layout">
         <div class="hero__copy">
-          <p class="hero__kicker">買うだけではない、結婚指輪の選び方。</p>
-          <h1 id="hero-title">結婚指輪を、ふたりで作る。</h1>
-          <p class="hero__lede">素材を選び、形を決め、工房で手を動かす。完成した指輪だけでなく、その日交わした会話や、スタッフに見守られながら仕上げた時間まで、ふたりの思い出になります。</p>
-          <div class="hero__proof" role="group" aria-label="鎌倉彫金工房の実績">
+          <p class="hero__kicker">結婚指輪を探しはじめたふたりへ</p>
+          <h1 id="hero-title">ふたりで作る、<br>結婚指輪。</h1>
+          <div class="hero__proof" role="group" aria-label="ファーストビューの要点">
             <p class="proof-item">
-              <span class="proof-item__value">年間14,060本</span>
-              <span class="proof-item__label">姉妹店を含む制作本数 2022年</span>
+              <span class="proof-item__value">買うだけじゃない</span>
             </p>
             <p class="proof-item">
-              <span class="proof-item__value">23,868件</span>
-              <span class="proof-item__label">当社調べ 掲載実績 2023年7月時点</span>
+              <span class="proof-item__value">職人サポート</span>
             </p>
             <p class="proof-item">
-              <span class="proof-item__value">約3時間</span>
-              <span class="proof-item__label">石留め等がない場合は当日完成</span>
-            </p>
-            <p class="proof-item">
-              <span class="proof-item__value">永久保証</span>
-              <span class="proof-item__label">仕上げ直しやサイズ調整に対応</span>
+              <span class="proof-item__value">最短約3時間</span>
             </p>
           </div>
           <div class="hero__actions" role="group" aria-label="主要な行動">
